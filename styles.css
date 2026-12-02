@@ -35,9 +35,9 @@ h1, h2, h3, p, figure { margin: 0; }
 .skip-link { position: absolute; z-index: 10; top: .75rem; left: .75rem; padding: .65rem 1rem; transform: translateY(-200%); background: var(--paper); color: var(--blue); border: 2px solid currentColor; }
 .skip-link:focus { transform: translateY(0); }
 .site-header { padding-inline: var(--gutter); }
-.site-nav { display: flex; min-height: 5rem; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: 1rem; }
+.site-nav { display: flex; min-height: 6rem; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: 1rem; }
 .brand, .footer-brand { color: var(--blue); font-weight: 700; letter-spacing: -.035em; text-decoration: none; }
-.brand { font-size: 1.7rem; line-height: 1.1; }
+.brand { font-size: 2.5rem; line-height: 1.05; white-space: nowrap; }
 .site-menu, .footer-links { display: flex; align-items: center; gap: 2rem; }
 .site-menu a, .footer-links a { color: var(--blue); font-size: 1rem; text-decoration: none; }
 .site-menu a { padding-block: .45rem; }
@@ -46,7 +46,7 @@ h1, h2, h3, p, figure { margin: 0; }
 .text-link:hover { border-bottom-width: 2px; }
 .home-page .site-header { width: min(1680px, 100%); }
 .portfolio-layout { display: grid; grid-template-columns: minmax(14rem, 19.5%) minmax(0, 1fr); width: min(1680px, 100%); margin-inline: auto; }
-.portfolio-index { min-width: 0; display: flex; flex-direction: column; padding: 4.15rem var(--gutter) 2.75rem; }
+.portfolio-index { min-width: 0; display: flex; flex-direction: column; padding: var(--gutter) var(--gutter) 2.75rem; }
 .portfolio-title { width: 100%; max-width: 17rem; margin: 0 0 3.75rem; color: var(--blue); font-weight: 700; letter-spacing: -.045em; line-height: 1.01; }
 .title-line { display: block; width: max-content; white-space: nowrap; letter-spacing: -.045em; }
 .title-design { font-size: clamp(2.6rem, 4.6vw, 4.75rem); }
@@ -62,7 +62,7 @@ h1, h2, h3, p, figure { margin: 0; }
 .concept-label { margin-left: .35rem; color: var(--muted); font-size: .8125rem; }
 .index-contact { margin-top: auto; padding-top: 6rem; font-size: 1rem; text-decoration: none; }
 .index-contact:hover { text-decoration: underline; }
-.project-gallery { min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "diary shorekind" "croquet calendars" "croquet notepads" "task notepads"; grid-template-rows: auto auto 1fr auto; align-items: stretch; gap: clamp(1.2rem, 2.15vw, 2rem); padding: clamp(1.5rem, 3vw, 3rem) clamp(1.2rem, 2.2vw, 2.25rem); background: var(--teal); }
+.project-gallery { min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "diary shorekind" "croquet calendars" "task notepads"; grid-template-rows: repeat(3, auto); align-items: stretch; gap: var(--gutter); padding: var(--gutter); background: var(--teal); }
 .project-gallery:focus { outline: none; }
 .project-card { min-width: 0; display: flex; flex-direction: column; border: 2px solid var(--blue); background: var(--card); scroll-margin-top: 1.5rem; }
 .card-diary { grid-area: diary; }
@@ -74,20 +74,20 @@ h1, h2, h3, p, figure { margin: 0; }
 .card-title { padding: 1.1rem var(--card-padding) 0; font-size: clamp(1.25rem, 2.15vw, 2.125rem); line-height: 1.15; letter-spacing: -.045em; font-weight: 700; color: var(--blue); }
 .card-title a { text-decoration: none; }
 .card-title a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
-.card-art { display: flex; align-items: center; justify-content: center; flex: 1; min-width: 0; padding: var(--card-padding); text-decoration: none; }
+.card-art { display: flex; align-items: flex-start; justify-content: center; flex: 1; min-width: 0; padding: var(--card-padding); text-decoration: none; }
 .card-art:focus-visible { outline-offset: -6px; }
-.diary-art { padding: 1.8rem 10% 2.25rem; }
+.diary-art { padding: var(--card-padding) 10% 2.25rem; }
 .diary-cover { width: 100%; aspect-ratio: 1042 / 1544; overflow: hidden; }
 .diary-cover img { width: 100%; height: 100%; object-fit: cover; object-position: right center; }
-.garment-art { padding: .6rem .6rem 1.5rem; }
+.garment-art { padding: var(--card-padding) .6rem 1.5rem; }
 .card-hoodie-crop { position: relative; width: 100%; aspect-ratio: 856 / 964; overflow: hidden; mix-blend-mode: multiply; }
 .card-hoodie-crop img { position: absolute; width: 126.168224%; height: auto; max-width: none; left: -13.084112%; top: -14.107884%; }
-.croquet-art { align-items: flex-start; padding: 1.75rem .8rem 1.5rem; }
+.croquet-art { padding: var(--card-padding) .8rem 1.5rem; }
 .wrong-ball-crop { width: 100%; overflow: hidden; }
 .wrong-ball-crop img { width: 100%; height: auto; }
-.calendar-art { padding: 1.75rem .8rem .8rem; }
+.calendar-art { padding: var(--card-padding) .8rem .8rem; }
 .calendar-art img { width: 100%; height: auto; }
-.notepad-art { padding: 1.5rem 11% 1.2rem; }
+.notepad-art { padding: var(--card-padding) 11% 1.2rem; }
 .notepad-art img { width: 100%; height: auto; }
 .task-card-copy { padding: 1.7rem var(--card-padding) 2rem; }
 .task-card-copy p { font-size: 1rem; line-height: 1.6; }
@@ -169,11 +169,13 @@ body.viewer-open { overflow: hidden; }
 .case-story-visual > .preview-open { position: static; margin-top: 1rem; }
 .case-hero > .case-story-visual { margin-top: 0; }
 .case-hero > .case-story-visual:not(.diary-visual) img { max-height: 43rem; width: auto; max-width: 100%; margin-inline: auto; }
+@media (min-width: 981px) {
+  .portfolio-title { transform: translateY(calc(-1 * var(--title-top-trim, 0px))); }
+}
 @media (min-width: 981px) and (min-height: 800px) {
   .index-content { position: sticky; top: 2rem; }
 }
 @media (max-width: 1100px) {
-  .portfolio-index { padding-inline: 1.4rem; }
   .index-list > li > a { font-size: 1rem; }
   .case-hero, .case-story { gap: 2rem; }
 }
@@ -194,9 +196,9 @@ body.viewer-open { overflow: hidden; }
 }
 @media (max-width: 700px) {
   .site-header { padding-inline: 1.25rem; }
-  .site-nav { min-height: 4.5rem; gap: 1rem; }
-  .brand { font-size: 1.35rem; }
-  .site-menu { gap: 1rem; }
+  .site-nav { min-height: 4.5rem; flex-wrap: wrap; gap: .5rem 1rem; }
+  .brand { font-size: 1.75rem; }
+  .site-menu { width: 100%; gap: 1.5rem; }
   .site-menu a { font-size: .9375rem; }
   .portfolio-index { padding: 1.5rem 1.25rem 1.6rem; }
   .index-content { display: block; }
@@ -247,7 +249,7 @@ body.viewer-open { overflow: hidden; }
   .next-project { margin-top: 2rem; }
 }
 @media (max-width: 380px) {
-  .brand { font-size: 1.2rem; }
+  .brand { font-size: 1.65rem; }
   .site-menu { gap: .7rem; }
   .site-menu a { font-size: .875rem; }
   .site-header { padding-inline: 1rem; }

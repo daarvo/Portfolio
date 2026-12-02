@@ -9,6 +9,7 @@ document.querySelectorAll("[data-year]").forEach((element) => {
 // Fit each line by font size, retaining natural letter shapes and both aligned edges.
 const fittedTitle = document.querySelector("[data-fit-title]");
 if (fittedTitle) {
+  const titleMetrics = document.createElement("canvas").getContext("2d");
   const fitTitle = () => {
     const width = fittedTitle.clientWidth;
     if (!width) return;
@@ -17,6 +18,19 @@ if (fittedTitle) {
       const measuredWidth = line.getBoundingClientRect().width;
       if (measuredWidth) line.style.fontSize = `${100 * width / measuredWidth}px`;
     });
+    // Align the visible top of the D, compensating for the font's line-box space.
+    const firstLine = fittedTitle.querySelector(".title-line");
+    if (titleMetrics && firstLine) {
+      const style = getComputedStyle(firstLine);
+      titleMetrics.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+      const metrics = titleMetrics.measureText(firstLine.textContent);
+      const { fontBoundingBoxAscent: ascent, fontBoundingBoxDescent: descent } = metrics;
+      if (Number.isFinite(ascent) && Number.isFinite(descent)) {
+        const trim = (parseFloat(style.lineHeight) - ascent - descent) / 2
+          + ascent - metrics.actualBoundingBoxAscent;
+        fittedTitle.style.setProperty("--title-top-trim", `${Math.max(0, trim)}px`);
+      }
+    }
   };
   fitTitle();
   document.fonts?.ready.then(fitTitle);

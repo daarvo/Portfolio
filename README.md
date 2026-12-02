@@ -20,10 +20,13 @@ Live website: https://daarvo.github.io/Portfolio/
 
 A warm-white sidebar holds the three-line title, **Design / & Digital /
 Products**, and the project index. Each title line is individually sized to the
-same width, preserving the font's natural proportions. A blue-teal field holds
+same width, preserving the font's natural proportions. The visible top of the
+heading aligns with the project boxes. A shared gutter aligns the name, title
+and gallery edges. A blue-teal field holds
 six separate project boxes with deep-blue borders and pale interiors. The
-desktop gallery places the diary, Croquet applications and Task board on the
-left; Shorekind, illustrated calendars and notepads sit on the right.
+desktop gallery uses three aligned rows: diary / Shorekind, Croquet applications /
+illustrated calendars, and Task board / notepads. Artwork keeps its original
+proportions within these shared row boundaries.
 
 At smaller widths the title moves above the gallery. On phones, the boxes stack
 in a single column and the project index becomes an expandable disclosure.
