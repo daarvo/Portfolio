@@ -41,8 +41,8 @@ h1, h2, h3, p, figure { margin: 0; }
 .site-menu a:hover, .footer-links a:hover, .site-menu a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--tan); }
 .text-link { display: inline-flex; width: fit-content; max-width: 100%; align-items: baseline; padding-bottom: .1rem; border-bottom: 1px solid var(--blue); color: var(--blue); line-height: 1.4; text-decoration: none; transition: border-color 160ms ease, color 160ms ease; }
 .text-link:hover { border-bottom-color: var(--tan); }
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 1.5rem; padding: 2.9rem var(--gutter) 3.1rem; border-bottom: var(--frame-line) solid var(--blue); }
-.hero h1 { color: var(--blue); font-size: clamp(3rem, 8.55vw, 7.35rem); font-weight: 500; line-height: .97; letter-spacing: -.068em; }
+.hero { background: var(--sand-background); display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 1.5rem; padding: 2.9rem var(--gutter) 3.1rem; border-bottom: var(--frame-line) solid var(--blue); }
+.hero h1 { color: var(--blue); font-size: clamp(3rem, 8.55vw, 7.35rem); font-weight: 700; line-height: .97; letter-spacing: -.06em; }
 .hero-link { margin-bottom: .25rem; font-size: 1rem; white-space: nowrap; }
 .work-heading { padding: .9rem var(--gutter); border-bottom: var(--frame-line) solid var(--blue); }
 .work-heading h2 { font-size: 1rem; font-weight: 500; color: var(--blue); }
