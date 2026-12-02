@@ -4,23 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Design and digital products by Dom Aarvold. Explore Croquet applications, Shorekind clothing and a personal task board.">
-  <meta name="theme-color" content="#287f89">
+  <meta name="theme-color" content="#0055b9">
   <meta property="og:title" content="Dom Aarvold — Design & digital products">
   <meta property="og:description" content="Croquet applications, Shorekind and other independent projects.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://daarvo.github.io/Portfolio/">
   <title>Dom Aarvold — Design & digital products</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261202-frame">
   <script src="script.js" defer></script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <div class="site-nav">
       <a class="brand" href="index.html" aria-label="Dom Aarvold, home">Dom Aarvold</a>
       <nav class="site-menu" aria-label="Main navigation">
-        <a href="#work">Work</a>
+        <a href="#work" aria-current="page">Work</a>
         <a href="about.html">About</a>
         <a href="about.html#contact">Contact</a>
       </nav>
@@ -29,55 +29,59 @@
   <main id="main" class="wrap">
     <section class="hero" aria-labelledby="home-title">
       <h1 id="home-title">Design &amp;<br>digital products</h1>
-      <a class="text-link hero-link" href="#work">View work <span aria-hidden="true">↓</span></a>
+      <a class="text-link hero-link" href="#work">Explore the work</a>
     </section>
     <section id="work" class="selected-work" aria-labelledby="work-title">
-      <h2 id="work-title" class="section-banner">Selected work</h2>
-      <article class="feature feature-croquet" aria-labelledby="croquet-title">
-        <div class="project-copy">
-          <h3 id="croquet-title" class="project-banner">Croquet<br> applications</h3>
-          <p class="project-summary">Rules, practice and referee support.</p>
-          <ul class="project-list">
-            <li><a href="croquet.html#wrong-ball">Wrong Ball</a></li>
-            <li><a href="croquet.html#croquet-practice">Croquet Practice</a></li>
-            <li><a href="croquet.html#text-a-ref">Text a Ref</a><span class="project-status">Concept</span></li>
-          </ul>
-          <a class="text-link project-link" href="croquet.html">Explore the projects <span aria-hidden="true">→</span></a>
-        </div>
-        <figure class="project-visual croquet-visual">
-          <div class="croquet-screen">
-            <img src="assets/wrong-ball-interface.png" width="765" height="1166" alt="The Wrong Ball question form, with previous and latest stroke inputs and a button to show possible remedies." fetchpriority="high" decoding="async">
-          </div>
-          <span class="croquet-ball" aria-hidden="true"></span>
-          <a class="preview-open" data-image-preview href="assets/wrong-ball-interface.png" data-preview-title="Wrong Ball — example interface" aria-label="Enlarge the Wrong Ball interface preview">Enlarge <svg class="external-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
-        </figure>
-      </article>
-      <article class="feature feature-shorekind" aria-labelledby="shorekind-title">
-        <figure class="project-visual shorekind-visual">
-          <div class="hoodie-crop">
-            <img src="assets/shorekind-puffin-hoodie.jpg" width="1080" height="1350" alt="The back of a Shorekind hoodie in Desert Dust, featuring the puffin, sun and rocks design." loading="lazy" decoding="async">
-          </div>
-          <img class="shorekind-logo" src="assets/shorekind-puffin-logo.png" width="1200" height="1200" alt="Shorekind Clothing Co." decoding="async">
-          <a class="preview-open" data-image-preview href="assets/shorekind-puffin-hoodie.jpg" data-preview-title="Shorekind — Puffin hoodie" aria-label="Enlarge the Shorekind design">Enlarge <svg class="external-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
-        </figure>
-        <div class="project-copy">
-          <h3 id="shorekind-title" class="project-banner">Shorekind</h3>
-          <p class="project-summary">A coastal clothing brand, from artwork to product.</p>
-          <ul class="project-list discipline-list">
-            <li>Identity</li>
-            <li>Print design</li>
-            <li>Online store</li>
-          </ul>
-          <a class="text-link project-link" href="shorekind.html">Explore the project <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
+      <div class="work-heading"><h2 id="work-title">Selected work</h2></div>
+      <div class="work-grid">
+        <article class="work-project work-croquet" aria-labelledby="croquet-title">
+          <header class="project-heading">
+            <div class="project-heading-row">
+              <h3 id="croquet-title" class="project-banner"><a href="croquet.html">Croquet applications</a></h3>
+              <a class="text-link project-entry" href="croquet.html" aria-label="Explore Croquet applications">Explore</a>
+            </div>
+            <p class="project-summary">Rules, practice and referee support.</p>
+          </header>
+          <figure class="application-stage">
+            <div class="application-input">
+              <img src="assets/wrong-ball-interface.png" width="765" height="1166" alt="Wrong Ball's question form puts the previous and latest strokes side by side." fetchpriority="high" decoding="async">
+            </div>
+            <div class="application-result">
+              <img src="assets/wrong-ball-interface.png" width="765" height="1166" alt="The result explains the wrong-ball situation and separates the required remedy from the next action." decoding="async">
+            </div>
+            <a class="preview-open" data-image-preview href="assets/wrong-ball-interface.png" data-preview-title="Wrong Ball — example development interface">View full interface</a>
+          </figure>
+          <nav class="application-links" aria-label="Croquet projects">
+            <a href="croquet.html#wrong-ball">Wrong Ball</a>
+            <a href="croquet.html#croquet-practice">Croquet Practice</a>
+            <a href="croquet.html#text-a-ref">Text a Ref <span>Concept</span></a>
+          </nav>
+        </article>
+        <article class="work-project work-shorekind" aria-labelledby="shorekind-title">
+          <header class="project-heading">
+            <div class="project-heading-row">
+              <h3 id="shorekind-title" class="project-banner"><a href="shorekind.html">Shorekind</a></h3>
+              <a class="text-link project-entry" href="shorekind.html" aria-label="Explore Shorekind">Explore</a>
+            </div>
+            <p class="project-summary">Illustration, identity and a coastal clothing brand.</p>
+          </header>
+          <figure class="garment-stage">
+            <div class="garment-crop">
+              <img src="assets/shorekind-puffin-hoodie.jpg" width="1080" height="1350" alt="A Shorekind puffin hoodie product mock-up in Desert Dust, showing the back print." fetchpriority="high" decoding="async">
+            </div>
+            <a class="preview-open" data-image-preview href="assets/shorekind-puffin-hoodie.jpg" data-preview-title="Shorekind — Puffin hoodie mock-up">View the design</a>
+          </figure>
+          <div class="project-bottom-link"><a class="text-link" href="https://shorekind.co.uk/" target="_blank" rel="noopener noreferrer">Visit Shorekind</a></div>
+        </article>
+      </div>
     </section>
     <section class="other-work" aria-labelledby="other-work-title">
-      <h2 id="other-work-title" class="section-banner">Other work</h2>
-      <a class="other-work-link" href="task-board.html"><span class="other-work-name">Task board</span><span class="other-work-summary">An application for everyday priorities, subtasks and planning.</span><span class="link-arrow" aria-hidden="true">→</span></a>
+      <h2 id="other-work-title">Also in the portfolio</h2>
+      <a class="other-work-link" href="task-board.html"><span class="other-work-name">Task board</span><span class="other-work-summary">Everyday priorities, subtasks and planning.</span><span class="other-work-action">Explore the project</span></a>
     </section>
   </main>
   <footer class="site-footer wrap">
+    <div class="footer-contact"><a href="about.html#contact">About &amp; contact</a></div>
     <div class="footer-inner">
       <a class="footer-brand" href="index.html">Dom Aarvold</a>
       <span class="copyright">© <span data-year>2026</span></span>

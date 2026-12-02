@@ -18,13 +18,16 @@ Live website: https://daarvo.github.io/Portfolio/
 ## Design
 
 The palette is defined at the top of `styles.css`: deep blue, blue turquoise,
-light sand, and white. The homepage uses flat heading banners, aligned project
-images, no decorative drop shadows, and no section numbering or image captions.
-The Croquet screenshot has a pale sand surround.
+light sand, and white. A continuous blue frame connects the navigation, hero,
+project grid and footer. On desktop, Croquet and Shorekind share an unequal 7/5
+layout with aligned turquoise-and-tan title strips. On smaller screens they
+stack into one column. Task board remains a compact, full-width project row.
+There are no decorative shadows, section numbers, or headings under images.
 
-The project visuals use original image files. CSS clips the Wrong Ball image to
-its question form, and the Shorekind image to the garment. The original files
-are preserved. The screenshot is a project illustration, not an embedded app.
+The project visuals use original image files. Two flat CSS crops present the
+Wrong Ball form and its result. The Shorekind mock-up is cropped to the full
+garment and keeps its original proportions. The original files are preserved.
+The screenshot is a project illustration, not an embedded app.
 Project pages pair the images with short design explanations. Image previews use
 a native dialog with keyboard focus handling, Escape and a visible Close button.
 
