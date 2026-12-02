@@ -6,39 +6,51 @@ Live website: https://daarvo.github.io/Portfolio/
 
 ## Files
 
-- `index.html`: the homepage, featuring Croquet applications and Shorekind.
-- `styles.css`: the shared layout, responsive rules and colour palette.
-- `script.js`: the copyright year and accessible, expandable image previews;
-  navigation, content and links to original images work without JavaScript.
-- `croquet.html`, `shorekind.html`, `task-board.html`: project information.
+- `index.html`: the portfolio gallery and project index.
+- `styles.css`: shared typography, colours, project boxes and responsive layout.
+- `script.js`: fitted title lines, the phone project-index disclosure, copyright
+  year and accessible image previews.
+- `diary.html`, `shorekind.html`, `croquet.html`, `calendars.html`,
+  `notepads.html`, `task-board.html`: project pages.
 - `about.html`: background and the existing GitHub contact route.
-- `assets/`: original project imagery, the favicon, and the locally served DM Sans
-  font with its Open Font License in `assets/fonts/OFL.txt`.
+- `assets/`: project artwork, favicon and locally served DM Sans font.
+  The font license is in `assets/fonts/OFL.txt`.
 
-## Design
+## Approved design
 
-The palette is defined at the top of `styles.css`: deep blue, blue turquoise,
-light sand, and white. A continuous blue frame connects the navigation, hero,
-project grid and footer. On desktop, Croquet and Shorekind share an unequal 7/5
-layout with aligned turquoise-and-tan title strips. On smaller screens they
-stack into one column. Task board remains a compact, full-width project row.
-There are no decorative shadows, section numbers, or headings under images.
+A warm-white sidebar holds the three-line title, **Design / & Digital /
+Products**, and the project index. Each title line is individually sized to the
+same width, preserving the font's natural proportions. A blue-teal field holds
+six separate project boxes with deep-blue borders and pale interiors. The
+desktop gallery places the diary, Croquet applications and Task board on the
+left; Shorekind, illustrated calendars and notepads sit on the right.
 
-The project visuals use original image files. Two flat CSS crops present the
-Wrong Ball form and its result. The Shorekind mock-up is cropped to the full
-garment and keeps its original proportions. The original files are preserved.
-The screenshot is a project illustration, not an embedded app.
-Project pages pair the images with short design explanations. Image previews use
-a native dialog with keyboard focus handling, Escape and a visible Close button.
+At smaller widths the title moves above the gallery. On phones, the boxes stack
+in a single column and the project index becomes an expandable disclosure.
+There are no decorative shadows, numbered sections or captions below images.
+Project headings and artwork link to their detail pages.
+
+## Artwork and accessibility
+
+The gallery uses real project assets, not the generated design mock-up.
+The diary front and the hoodie garment are cropped with CSS; their original
+source proportions and content are retained. The Cardiff calendar is encoded
+as a full-resolution WebP for a smaller download. The Wrong Ball image is a
+development screenshot, not an embedded interactive app.
+
+All pages have skip links, meaningful image alternatives and visible keyboard
+focus. Native image dialogs support Escape, a Close button, and focus returning
+to the triggering link. Content, project navigation and original-image links
+remain usable without JavaScript. The mobile index stays expanded without it.
 
 ## Run and publish
 
 Open `index.html` in a browser, or serve this directory with a static web server.
 No package installation or build is required.
 
-GitHub Pages publishes the root of the `main` branch. Keep relative asset and page
-URLs so they work under the `/Portfolio/` path. The `.nojekyll` file keeps the
-deployment static.
+GitHub Pages publishes the root of the `main` branch. Relative URLs keep the
+site working under `/Portfolio/`, and `.nojekyll` keeps deployment static.
 
 The ignored `dist/` and `.openai/` directories are local preview configuration
-and are not required by GitHub Pages.
+and are not required by GitHub Pages. QA fixtures are only in the ignored
+preview output and are not published.

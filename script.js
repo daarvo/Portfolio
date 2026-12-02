@@ -6,6 +6,36 @@ document.querySelectorAll("[data-year]").forEach((element) => {
   element.textContent = currentYear;
 });
 
+// Fit each line by font size, retaining natural letter shapes and both aligned edges.
+const fittedTitle = document.querySelector("[data-fit-title]");
+if (fittedTitle) {
+  const fitTitle = () => {
+    const width = fittedTitle.clientWidth;
+    if (!width) return;
+    fittedTitle.querySelectorAll(".title-line").forEach((line) => {
+      line.style.fontSize = "100px";
+      const measuredWidth = line.getBoundingClientRect().width;
+      if (measuredWidth) line.style.fontSize = `${100 * width / measuredWidth}px`;
+    });
+  };
+  fitTitle();
+  document.fonts?.ready.then(fitTitle);
+  if (typeof ResizeObserver !== "undefined") {
+    new ResizeObserver(fitTitle).observe(fittedTitle);
+  } else {
+    window.addEventListener("resize", fitTitle);
+  }
+}
+
+// Keep the work close to the title on phones; the full index is one tap away.
+const projectIndex = document.querySelector(".project-index");
+if (projectIndex) {
+  const compactIndex = window.matchMedia("(max-width: 700px)");
+  const updateIndex = () => { projectIndex.open = !compactIndex.matches; };
+  updateIndex();
+  compactIndex.addEventListener("change", updateIndex);
+}
+
 const previewLinks = document.querySelectorAll("[data-image-preview]");
 if (previewLinks.length && typeof HTMLDialogElement !== "undefined") {
   const viewer = document.createElement("dialog");

@@ -3,19 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Design and digital products by Dom Aarvold. Explore Croquet applications, Shorekind clothing and a personal task board.">
-  <meta name="theme-color" content="#0055b9">
+  <meta name="description" content="Design and digital products by Dom Aarvold. Explore independent applications, Shorekind clothing, illustrated calendars and stationery.">
+  <meta name="theme-color" content="#008f99">
   <meta property="og:title" content="Dom Aarvold — Design & digital products">
-  <meta property="og:description" content="Croquet applications, Shorekind and other independent projects.">
+  <meta property="og:description" content="Independent applications, illustration, clothing and printed products.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://daarvo.github.io/Portfolio/">
   <title>Dom Aarvold — Design & digital products</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261202-tan-title">
-  <script src="script.js" defer></script>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261202-boxed">
+  <script src="script.js?v=20261202-boxed" defer></script>
 </head>
 <body class="home-page">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#work">Skip to projects</a>
   <header class="site-header wrap">
     <div class="site-nav">
       <a class="brand" href="index.html" aria-label="Dom Aarvold, home">Dom Aarvold</a>
@@ -26,70 +27,86 @@
       </nav>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="home-title">
-      <h1 id="home-title">Design &amp;<br>digital products</h1>
-      <a class="text-link hero-link" href="#work">Explore the work</a>
-    </section>
-    <section id="work" class="selected-work" aria-labelledby="work-title">
-      <div class="work-heading"><h2 id="work-title">Selected work</h2></div>
-      <div class="work-grid">
-        <article class="work-project work-croquet" aria-labelledby="croquet-title">
-          <header class="project-heading">
-            <div class="project-heading-row">
-              <h3 id="croquet-title" class="project-banner"><a href="croquet.html">Croquet applications</a></h3>
-              <a class="text-link project-entry" href="croquet.html" aria-label="Explore Croquet applications">Explore</a>
-            </div>
-            <p class="project-summary">Rules, practice and referee support.</p>
-          </header>
-          <figure class="application-stage">
-            <div class="application-input">
-              <img src="assets/wrong-ball-interface.png" width="765" height="1166" alt="Wrong Ball's question form puts the previous and latest strokes side by side." fetchpriority="high" decoding="async">
-            </div>
-            <div class="application-result">
-              <img src="assets/wrong-ball-interface.png" width="765" height="1166" alt="The result explains the wrong-ball situation and separates the required remedy from the next action." decoding="async">
-            </div>
-            <a class="preview-open" data-image-preview href="assets/wrong-ball-interface.png" data-preview-title="Wrong Ball — example development interface">View full interface</a>
-          </figure>
-          <nav class="application-links" aria-label="Croquet projects">
-            <a href="croquet.html#wrong-ball">Wrong Ball</a>
-            <a href="croquet.html#croquet-practice">Croquet Practice</a>
-            <a href="croquet.html#text-a-ref">Text a Ref <span>Concept</span></a>
+  <main id="main" class="portfolio-layout">
+    <div class="portfolio-index">
+      <div class="index-content">
+        <h1 class="portfolio-title" aria-label="Design & Digital Products" data-fit-title>
+          <span class="title-line title-design" aria-hidden="true">Design</span>
+          <span class="title-line title-digital" aria-hidden="true">&amp; Digital</span>
+          <span class="title-line title-products" aria-hidden="true">Products</span>
+        </h1>
+        <details class="project-index" open>
+          <summary>Explore the projects</summary>
+          <nav aria-label="Project index">
+            <ul class="index-list">
+              <li>
+                <a href="#croquet">Croquet applications</a>
+                <ul class="index-apps">
+                  <li><a href="croquet.html#wrong-ball">Wrong Ball</a></li>
+                  <li><a href="croquet.html#croquet-practice">Croquet Practice</a></li>
+                  <li><a href="croquet.html#text-a-ref">Text a Ref <span class="concept-label">Concept</span></a></li>
+                </ul>
+              </li>
+              <li><a href="#shorekind">Shorekind</a></li>
+              <li><a href="#diary">Questionable Decisions</a></li>
+              <li><a href="#calendars">Calendars</a></li>
+              <li><a href="#notepads">Notepads</a></li>
+              <li><a href="#task-board">Task board</a></li>
+            </ul>
           </nav>
-        </article>
-        <article class="work-project work-shorekind" aria-labelledby="shorekind-title">
-          <header class="project-heading">
-            <div class="project-heading-row">
-              <h3 id="shorekind-title" class="project-banner"><a href="shorekind.html">Shorekind</a></h3>
-              <a class="text-link project-entry" href="shorekind.html" aria-label="Explore Shorekind">Explore</a>
-            </div>
-            <p class="project-summary">Illustration, identity and a coastal clothing brand.</p>
-          </header>
-          <figure class="garment-stage">
-            <div class="garment-crop">
-              <img src="assets/shorekind-puffin-hoodie.jpg" width="1080" height="1350" alt="A Shorekind puffin hoodie product mock-up in Desert Dust, showing the back print." fetchpriority="high" decoding="async">
-            </div>
-            <a class="preview-open" data-image-preview href="assets/shorekind-puffin-hoodie.jpg" data-preview-title="Shorekind — Puffin hoodie mock-up">View the design</a>
-          </figure>
-          <div class="project-bottom-link"><a class="text-link" href="https://shorekind.co.uk/" target="_blank" rel="noopener noreferrer">Visit Shorekind</a></div>
-        </article>
+        </details>
       </div>
-    </section>
-    <section class="other-work" aria-labelledby="other-work-title">
-      <h2 id="other-work-title">Also in the portfolio</h2>
-      <a class="other-work-link" href="task-board.html"><span class="other-work-name">Task board</span><span class="other-work-summary">Everyday priorities, subtasks and planning.</span><span class="other-work-action">Explore the project</span></a>
+      <a class="index-contact" href="about.html#contact">About &amp; contact</a>
+    </div>
+    <section id="work" class="project-gallery" aria-label="Portfolio projects" tabindex="-1">
+      <article class="project-card card-diary" id="diary" aria-labelledby="diary-title">
+        <h2 class="card-title" id="diary-title"><a href="diary.html">Questionable Decisions</a></h2>
+        <a class="card-art diary-art" href="diary.html" aria-label="Explore the Questionable Decisions 2027 diary">
+          <div class="diary-cover">
+            <img src="assets/diary-2027-cover.png" width="2200" height="1544" alt="Questionable Decisions 2027 diary cover, with bold lettering and pink, orange and turquoise bands on blue." fetchpriority="high" decoding="async">
+          </div>
+        </a>
+      </article>
+      <article class="project-card card-shorekind" id="shorekind" aria-labelledby="shorekind-title">
+        <h2 class="card-title" id="shorekind-title"><a href="shorekind.html">Shorekind</a></h2>
+        <a class="card-art garment-art" href="shorekind.html" aria-label="Explore Shorekind clothing and illustration">
+          <div class="card-hoodie-crop">
+            <img src="assets/shorekind-puffin-hoodie.jpg" width="1080" height="1350" alt="A tan Shorekind hoodie product mock-up, with a puffin, sun and rocks printed on the back." fetchpriority="high" decoding="async">
+          </div>
+        </a>
+      </article>
+      <article class="project-card card-croquet" id="croquet" aria-labelledby="croquet-title">
+        <h2 class="card-title" id="croquet-title"><a href="croquet.html">Croquet applications</a></h2>
+        <a class="card-art croquet-art" href="croquet.html" aria-label="Explore Wrong Ball, Croquet Practice and Text a Ref">
+          <div class="wrong-ball-crop">
+            <img src="assets/wrong-ball-interface.png" width="765" height="1166" alt="Wrong Ball development interface, showing the previous and latest strokes and a result explaining the wrong-ball situation." loading="lazy" decoding="async">
+          </div>
+        </a>
+      </article>
+      <article class="project-card card-calendars" id="calendars" aria-labelledby="calendars-title">
+        <h2 class="card-title" id="calendars-title"><a href="calendars.html">Illustrated calendars</a></h2>
+        <a class="card-art calendar-art" href="calendars.html" aria-label="Explore the Cardiff 2027 Calendar">
+          <img src="assets/cardiff-2027-calendar.webp" width="2200" height="1569" alt="Cardiff 2027 Calendar cover, with colourful lettering above an illustrated skyline and waterfront." loading="lazy" decoding="async">
+        </a>
+      </article>
+      <article class="project-card card-notepads" id="notepads" aria-labelledby="notepads-title">
+        <h2 class="card-title" id="notepads-title"><a href="notepads.html">Notepads</a></h2>
+        <a class="card-art notepad-art" href="notepads.html" aria-label="Explore the Things I’ll Pretend to Do notepad">
+          <img src="assets/things-ill-pretend-to-do-notepad.png" width="1284" height="1800" alt="Things I’ll Pretend to Do notepad, with a yellow paper-plane heading and blank checklists for Today, in theory and If I get round to it." loading="lazy" decoding="async">
+        </a>
+      </article>
+      <article class="project-card card-task" id="task-board" aria-labelledby="task-title">
+        <h2 class="card-title" id="task-title"><a href="task-board.html">Task board</a></h2>
+        <div class="task-card-copy">
+          <p>Everyday priorities, subtasks and planning.</p>
+          <a class="text-link" href="task-board.html">Explore project</a>
+        </div>
+      </article>
     </section>
   </main>
-  <footer class="site-footer wrap">
-    <div class="footer-contact"><a href="about.html#contact">About &amp; contact</a></div>
-    <div class="footer-inner">
-      <a class="footer-brand" href="index.html">Dom Aarvold</a>
-      <span class="copyright">© <span data-year>2026</span></span>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="about.html">About</a>
-        <a href="about.html#contact">Contact</a>
-      </nav>
-    </div>
+  <footer class="home-footer">
+    <span>© <span data-year>2026</span> Dom Aarvold</span>
+    <a href="about.html#contact">About &amp; contact</a>
   </footer>
 </body>
 </html>
