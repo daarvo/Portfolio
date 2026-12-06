@@ -11,8 +11,10 @@ Live website: https://daarvo.github.io/Portfolio/
 - `script.js`: fitted title lines, the phone project-index disclosure, copyright
   year and accessible image previews.
 - `diary.html`, `shorekind.html`, `croquet.html`, `calendars.html`,
-  `notepads.html`, `task-board.html`: project pages.
-- `about.html`: background and the existing GitHub contact route.
+  `notepads.html`, `task-board.html` and `shorekind-ai.html` cover the projects.
+- `sample-task.js` runs the preset task walkthrough entirely in the browser.
+  It has no access to any private account or live data.
+- `about.html`: background, professional enquiries and GitHub.
 - `assets/`: project artwork, favicon and locally served DM Sans font.
   The font license is in `assets/fonts/OFL.txt`.
 
@@ -24,8 +26,8 @@ same width, preserving the font's natural proportions. The visible top of the
 heading aligns with the project boxes. A shared gutter aligns the name, title
 and gallery edges. A blue-teal field holds
 six separate project boxes with deep-blue borders and pale interiors. The
-desktop gallery uses three aligned rows: diary / Shorekind, Croquet applications /
-illustrated calendars, and Task board / notepads. Artwork keeps its original
+desktop gallery leads with AI at Shorekind and the personal assistant, then
+croquet applications and the diary, followed by calendars and notepads. Artwork keeps its original
 proportions within these shared row boundaries.
 
 At smaller widths the title moves above the gallery. On phones, the boxes stack
@@ -35,7 +37,10 @@ Project headings and artwork link to their detail pages.
 
 ## Artwork and accessibility
 
-The gallery uses real project assets, not the generated design mock-up.
+The gallery uses project artwork and interface screenshots. Assistant screenshots
+show the actual interface populated offline with fictional tasks and chat.
+The shop report and messages are illustrative. Keep both examples free of
+private correspondence, live workspace links and credentials.
 The diary front and the hoodie garment are cropped with CSS; their original
 source proportions and content are retained. The Cardiff calendar is encoded
 as a full-resolution WebP for a smaller download. The Wrong Ball image is a
@@ -55,5 +60,4 @@ GitHub Pages publishes the root of the `main` branch. Relative URLs keep the
 site working under `/Portfolio/`, and `.nojekyll` keeps deployment static.
 
 The ignored `dist/` and `.openai/` directories are local preview configuration
-and are not required by GitHub Pages. QA fixtures are only in the ignored
-preview output and are not published.
+and are not required by GitHub Pages. Keep local QA fixtures outside the published tree.
